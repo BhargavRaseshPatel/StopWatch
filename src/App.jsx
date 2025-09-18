@@ -31,7 +31,7 @@ function App() {
   return (
     <>
       <h1>Stopwatch</h1>
-      <p>Time: {(Math.floor(timer / 60000)).toString().padStart(2, '0')}:{(Math.floor((timer % 60000) / 1000)).toString().padStart(2, '0')}</p>
+      <p>Time: {(Math.floor(timer / 60000))}:{(Math.floor((timer % 60000) / 1000)).toString().padStart(2, '0')}</p>
       <div style={{display : 'flex'}}>
       <button style={{ display: visibleStartButton ? 'flex' : 'none' }} onClick={handleStart}>Start</button>
       <button style={{ display: !visibleStartButton ? 'flex' : 'none' }} onClick={handleStop}>Stop</button>
